@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premiership Predictions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Premiership Predictions</h1>
+            <p class="subtitle">Predict the outcomes of upcoming premiership matches</p>
+        </header>
+
+        <main>
+            <section class="prediction-form">
+                <h2>Add New Prediction</h2>
+                <form id="predictionForm">
+                    <div class="form-group">
+                        <label for="homeTeam">Home Team:</label>
+                        <input type="text" id="homeTeam" name="homeTeam" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="awayTeam">Away Team:</label>
+                        <input type="text" id="awayTeam" name="awayTeam" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="prediction">Prediction:</label>
+                        <select id="prediction" name="prediction" required>
+                            <option value="">Select outcome...</option>
+                            <option value="home">Home Win</option>
+                            <option value="draw">Draw</option>
+                            <option value="away">Away Win</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confidence">Confidence (%):</label>
+                        <input type="number" id="confidence" name="confidence" min="1" max="100" value="50" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Add Prediction</button>
+                </form>
+            </section>
+
+            <section class="predictions-list">
+                <h2>Your Predictions</h2>
+                <div id="predictionsContainer">
+                    <p class="no-predictions">No predictions yet. Add your first prediction above!</p>
+                </div>
+            </section>
+
+            <section class="stats">
+                <h2>Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalPredictions">0</div>
+                        <div class="stat-label">Total Predictions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="avgConfidence">0%</div>
+                        <div class="stat-label">Avg. Confidence</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Premiership Predictions. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
